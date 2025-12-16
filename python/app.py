@@ -1,5 +1,6 @@
 from sign_validator import SignValidator
 from stack_sorter import StackSorter
+from queue_utils import QueueUtils
 
 
 def run_sign_validator():
@@ -41,6 +42,13 @@ def imprimir_desde_tope(stack):
 
     print()
 
+def run_palindrome():
+    print("--- Palindromo PYTHON---")
+    print("ana es palindromo? ", QueueUtils.es_palindromo("ana"))
+    print("radar es palindromo? ", QueueUtils.es_palindromo("radar"))
+    print("java es palindromo? ", QueueUtils.es_palindromo("java"))
+
 if __name__ == "__main__":
     run_sign_validator()
     run_stack_sort()
+    run_palindrome()

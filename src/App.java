@@ -1,5 +1,6 @@
 import java.util.Stack;
 
+import utils.QueueUtils;
 import utils.SignValidator;
 import utils.StackSorter;
 
@@ -8,6 +9,7 @@ public class App {
     public static void main(String[] args) {
         runSignValidator();
         runStackSort();
+        runPalindrome();
     }
 
     private static void runSignValidator() {
@@ -34,13 +36,12 @@ public class App {
         System.out.println("Stack ordenado:");
         imprimirDesdeTope(stack);
 
-
     }
 
     private static void imprimirDesdeTope(Stack<Integer> stack) {
         Stack<Integer> aux = new Stack<>();
         System.out.print("(tope) ");
-        
+
         while (!stack.isEmpty()) {
             int temp = stack.pop();
             System.out.print(temp);
@@ -54,7 +55,14 @@ public class App {
         while (!aux.isEmpty()) {
             stack.push(aux.pop());
         }
-        
+
         System.out.println();
     }
+
+    private static void runPalindrome() {
+        System.out.println("ana es palindromo? " + QueueUtils.esPalindromo("ana"));
+        System.out.println("radar es palindromo? " + QueueUtils.esPalindromo("radar"));
+        System.out.println("java es palindromo? " + QueueUtils.esPalindromo("java"));
+    }
+
 }
